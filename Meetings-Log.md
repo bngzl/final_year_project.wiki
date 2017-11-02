@@ -28,3 +28,7 @@
 1. Complete Project Inception Report (Deadline: 6 Nov) 
 2. Schedule interview with Second Marker 
 3. Draft a proposed project Gantt Chart 
+
+*** 
+
+## Meeting 3 (16 Nov 17) 
