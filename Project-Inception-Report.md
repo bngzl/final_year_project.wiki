@@ -24,6 +24,8 @@ There is an extended scope of the project once this initial calibration procedur
 #### Project Phase 1: 
 1. Locate speakers in 3D space using a 360 spherical camera utilising OpenCV as a tool 
     1. Locate dots in terms of pixel locations 
+    2. Map pixel locations in 360 degree camera to actual spatial position based on field of view and distance 
+    3. Verify the mapping done by camera software; Alternative is to use the raw map and design an algorithm to stitch it. 
 
 2. Integrate location function into existing methods to calibrate the microphone arrays 
     1. 
@@ -33,3 +35,8 @@ There is an extended scope of the project once this initial calibration procedur
 
 
 ### Summary of Risks 
+#### In Project Phase 1: 
+1. Mapping done by camera software is inaccurate 
+2. Locating done by OpenCV is not accurate enough for precise calibration of microphone array 
+
+#### In Project Phase 2: 
