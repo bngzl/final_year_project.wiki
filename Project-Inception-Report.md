@@ -43,7 +43,7 @@ The idealised goal of this project is to improve the calibration process by simp
 2. It is unclear if the mapping of pixel locations to direction and position is going to be sufficiently accurate. 
 
 #### Fall Back: 
-1. To map and model the array in 2D space as opposed to 3D. 
+To map and model the array in 2D space as opposed to 3D. 
 
 #### Extensions: 
 A possible reach goal is to design, fabricate and measure a novel array geometry. 
