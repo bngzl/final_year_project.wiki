@@ -1,1 +1,16 @@
-# Title: Microphone Array Calibration using a 360 Degree Camera
+# Project Inception Report 
+## Project Overview 
+### Title: 
+Microphone Array Calibration using a 360 Degree Camera
+
+### Description: 
+Many acoustic signal processing algorithms exploit the small amplitude and time differences which exist when the same sound wave is observed by multiple microphones. Often these differences are assumed to originate from an overly simple model of sound propagation in which the microphones and their mounting do not interact with the sound field. However, mismatch between the assumed model and the real sound propagation limits the performance of the algorithms. Array calibration involves making measurements of the true sound propagation for a series of known sound source directions. Whilst the acoustic measurement itself is very quick, determining the ground truth position of the source can be difficult. The aim of this project is to develop a rapid method for calibrating microphone arrays where the ground truth direction is determined using a spherical camera. The effectiveness of the array calibration will be evaluated in terms of the improvement in performance of a typical beamforming algorithm. Many avenues exist for extending the scope of the project once an initial calibration procedure has been verified.
+
+The project will use signal processing and Matlab and involve practical experiments. A mini-series of tutorials will be given in the autumn term as an introduction to acoustics for signal processing.
+
+## Project Definition 
+### Aims and Background Material 
+
+### Student Summary of Project Deliverables, Fallbacks and Extensions 
+
+### Summary of Risks 
