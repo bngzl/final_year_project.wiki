@@ -3,6 +3,9 @@
 1. Familiarise self with OpenCV and Python 
 2. Track and determine location of coloured dots in space 
 
+***
+
+
 ### To Do: 
 1. Set up relevant environments
 2. Set up version control environment (Git) 
