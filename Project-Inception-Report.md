@@ -1,4 +1,3 @@
-# Project Inception Report 
 ## Project Overview 
 ### Title: 
 Microphone Array Calibration using a 360 Degree Camera
@@ -26,11 +25,18 @@ The idealised goal of this project is to improve the calibration process by simp
     3. Verify the mapping done by camera software; Alternative is to use the raw map and design an algorithm to stitch it. 
 
 2. Identifying the time of arrival of signals 
-    1. This will be first be done with the use of a sound card connected to the speaker, microphone array and a feedback loop. (The sound card measures the distance by calculating received signal delays) 
+    1. This will be first be done with the use of a sound card connected to the speaker, microphone array and a feedback loop. (The sound card measures the distance by calculating received signal delays). 
+        - Speed of sound is affected by temperature and humidity 
     2. If possible, image processing can be done to determine the direction, position and distance instead 
+    3. This will all be done with the help of a reference microphone 
 
 #### Project Phase 2: Signal Processing; Integrating location into existing calibration method 
-
+1. Determine if received signal is a spherical or planar wave at given frequency. (The higher the frequency, the more far-field the wave will be perceived to be (i.e more planar) at a given distance) 
+2. Interpolate the tested sample points to model the entire domain (Distance as a function of direction) 
+    1. Involves first ensuring the degree change between speakers and array manifold is exact 
+    2. Based on samples taken, produce a spherical harmonic domain representation of the array manifold 
+    3. Need to account for uncertainty in measurements - Compare between analytical and numerical method solution 
+3. Upon obtaining the magnitude spherical harmonics plot, obtain phase spherical harmonics plot 
 
 #### Known-Unknowns: 
 1. It is unclear at the moment whether the image resolution of a 360 spherical camera is sufficient to accurately determine the distance of a speaker without the use of a sound card. 
@@ -43,8 +49,6 @@ The idealised goal of this project is to improve the calibration process by simp
 A possible reach goal is to design, fabricate and measure a novel array geometry. 
 
 ### C. Summary of Risks 
-#### In Project Phase 1: 
-1. Mapping done by camera software is inaccurate 
-2. Locating done by OpenCV is not accurate enough for precise calibration of microphone array 
-
-#### In Project Phase 2: 
+1. Time management 
+2. Availability of space to make measurements over the duration of project 
+3. Poor resolution of the 360 Spherical Camera 
