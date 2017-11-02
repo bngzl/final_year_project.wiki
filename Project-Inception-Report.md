@@ -11,26 +11,36 @@ The project will use signal processing and Matlab and involve practical experime
 ## Project Definition 
 ### A. Aims and Background Material 
 #### Background: 
-A 
-
-A microphone array calibration is often a tedious process where measurements of true sound propagations for a series of known sound source directions is made difficult by the determination of the ground truth position of the source (speaker). 
+A microphone array calibration is often a tedious process where measurements of true sound propagations for a series of known sound source directions have to be made. To do so traditionally requires the determination of ground truth positions of sources at various position in a given space and the need to conduct such calibration with relatively large amount of space and set-up required. 
 
 #### Aims
-The overall aim of this project is to develop an effective and efficient method to calibrate the microphone arrays where the ground truth direction is determined using a spherical camera. Hence, this project aims to use image processing to produce a spherical harmonic domain representation of the array manifold as compared to utilising traditional methods of distance measurement. The effectiveness of the array calibration will then be validated by comparing simulation to measured results. Additionally, the 
+The overall aim of this project is to develop an effective and efficient method to calibrate the microphone arrays where the ground truth direction is determined using a spherical camera. Hence, this project aims to use image processing to produce a spherical harmonic domain representation of the array manifold as compared to utilising traditional methods of distance measurement. The effectiveness of the array calibration could then be validated by comparing simulation to measured results or predicting results of speakers placed in arbitrary positions. 
+
+The idealised goal of this project is to improve the calibration process by simplifying the set up, making it portable and finally to automate the entire process. If successful, this project could automate and simplify the calibration of hearing aids in users' homes. 
 
 ### B. Student Summary of Project Deliverables, Fallbacks and Extensions 
-#### Project Phase 1: 
+#### Project Phase 1: Image Processing
 1. Locate speakers in 3D space using a 360 spherical camera utilising OpenCV as a tool 
     1. Locate dots in terms of pixel locations 
     2. Map pixel locations in 360 degree camera to actual spatial position based on field of view and distance 
     3. Verify the mapping done by camera software; Alternative is to use the raw map and design an algorithm to stitch it. 
 
-2. Integrate location function into existing methods to calibrate the microphone arrays 
-    1. 
+2. Identifying the time of arrival of signals 
+    1. This will be first be done with the use of a sound card connected to the speaker, microphone array and a feedback loop. (The sound card measures the distance by calculating received signal delays) 
+    2. If possible, image processing can be done to determine the direction, position and distance instead 
 
-#### Project Phase 2: 
+#### Project Phase 2: Signal Processing; Integrating location into existing calibration method 
 
 
+#### Known-Unknowns: 
+1. It is unclear at the moment whether the image resolution of a 360 spherical camera is sufficient to accurately determine the distance of a speaker without the use of a sound card. 
+2. It is unclear if the mapping of pixel locations to direction and position is going to be sufficiently accurate. 
+
+#### Fall Back: 
+1. To map and model the array in 2D space as opposed to 3D. 
+
+#### Extensions: 
+A possible reach goal is to design, fabricate and measure a novel array geometry. 
 
 ### C. Summary of Risks 
 #### In Project Phase 1: 
