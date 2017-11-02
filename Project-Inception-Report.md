@@ -9,7 +9,7 @@ Many acoustic signal processing algorithms exploit the small amplitude and time 
 The project will use signal processing and Matlab and involve practical experiments. A mini-series of tutorials will be given in the autumn term as an introduction to acoustics for signal processing.
 
 ## Project Definition 
-### 1. Aims and Background Material 
+### A. Aims and Background Material 
 Background: As microphone array calibration is often a tedious process where measurements of true sound propagations for a series of known sound source directions is made difficult by the determination of the ground truth position of the source (speaker). 
 The overall aim of this project is to develop an effective and efficient method to calibrate the microphone arrays where the ground truth direction is determined using a spherical camera. The effectiveness of the array calibration is then evaluated in terms of the improvement in performance of a typical beam forming algorithm. 
 There is an extended scope of the project once this initial calibration procedure has been verified. 
@@ -20,7 +20,7 @@ There is an extended scope of the project once this initial calibration procedur
 
 
 
-### 2. Student Summary of Project Deliverables, Fallbacks and Extensions 
+### B. Student Summary of Project Deliverables, Fallbacks and Extensions 
 #### Project Phase 1: 
 1. Locate speakers in 3D space using a 360 spherical camera utilising OpenCV as a tool 
     1. Locate dots in terms of pixel locations 
@@ -34,7 +34,7 @@ There is an extended scope of the project once this initial calibration procedur
 
 
 
-### 3. Summary of Risks 
+### C. Summary of Risks 
 #### In Project Phase 1: 
 1. Mapping done by camera software is inaccurate 
 2. Locating done by OpenCV is not accurate enough for precise calibration of microphone array 
