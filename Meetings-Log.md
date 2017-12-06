@@ -32,3 +32,11 @@
 *** 
 
 ## Meeting 3 (16 Nov 17) 
+
+## Meeting 4 (6 Dec 17) 
+### To Do: 
+#### Technical 
+Wrap up detection into a function 
+Basic: getPosition
+Advanced: Start tracking, Stop tracking - get vector
+Complex: Start tracking, getPosition, Stop tracking 
