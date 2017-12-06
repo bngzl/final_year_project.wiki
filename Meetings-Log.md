@@ -34,6 +34,9 @@
 ## Meeting 3 (16 Nov 17) 
 
 ## Meeting 4 (6 Dec 17) 
+### Content: 
+1. Update on progress for contour detection and its robustness 
+
 ### To Do: 
 #### Technical 
 Wrap up detection into a function 
