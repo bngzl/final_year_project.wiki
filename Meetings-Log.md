@@ -7,8 +7,8 @@
     - If possible, link up the image processing to current methods for sampling and interpolation 
 
 ### To Do: 
-1. Figure out RICOH THETA V api commands via gphoto2 to script out the accessing of camera images 
-2. Improve on frame detection algorithm: Currently not robust enough to detect frame in the stitched image of the RICOH THETA V Camera 
+1. ~~Figure out RICOH THETA V api commands via gphoto2 to script out the accessing of camera images~~ 
+2. ~~Improve on frame detection algorithm: Currently not robust enough to detect frame in the stitched image of the RICOH THETA V Camera~~ 
 3. Map pixel locations to actual azimuths 
 
 *** 
@@ -19,12 +19,12 @@
 2. Discussed update of frame detection algorithm to focus on canny edge detection instead of colour masking - results were better 
 
 ### To Do: 
-1. Find workaround for image processing stage
-    - Explore porting entire system to Linux 
-    - Access RICOH THETA V images using gphoto2 package via command in bash 
-    - Image processing to be done on single images instead of live video feed 
+1. ~~Find workaround for image processing stage~~
+    - ~~Explore porting entire system to Linux~~ 
+    - ~~Access RICOH THETA V images using gphoto2 package via command in bash~~ 
+    - ~~Image processing to be done on single images instead of live video feed~~ 
 2. Script out the accessing of images from RICOH THETA V camera in bash 
-3. Download and install MATLAB and relevant drivers into Linux 
+3. ~~Download and install MATLAB and relevant drivers into Linux~~ 
 
 ***
 
@@ -37,8 +37,8 @@
 5. Realised that initial algorithm for frame detection wasn't robust in the lab  
 
 ### To Do: 
-1. Attempt to interface RICOH THETA V with OpenCV Video Feed
-2. Download and install drivers of Signal Processor for array calibration process
+1. ~~Attempt to interface RICOH THETA V with OpenCV Video Feed~~
+2. ~~Download and install drivers of Signal Processor for array calibration process~~
 
 *** 
 
@@ -48,8 +48,8 @@
 2. Received RICOH Theta V Camera
 
 ### To Do: 
-1. Complete Interim Report
-2. Source for additional readings on Spherical Array Processing 
+1. ~~Complete Interim Report~~
+2. ~~Source for additional readings on Spherical Array Processing~~ 
 
 ***
 
@@ -59,7 +59,7 @@
 
 ### To Do: 
 #### Technical 
-1. Wrapping detection into functions with toolbox 
+1. ~~Wrapping detection into functions with toolbox~~ 
 2. Add in Tracking Feature 
     - Basic: getPosition
     - Advanced: Start tracking, Stop tracking - get vector
