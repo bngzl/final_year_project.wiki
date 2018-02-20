@@ -68,10 +68,30 @@ Continue with efforts
 1. Attempt to interface RICOH THETA V with OpenCV Video Feed
 2. Download and install drivers of Signal Processor for array calibration process
 
-*** Meeting 7 (5 Feb 18) 
+*** 
+## Meeting 7 (5 Feb 18) 
 ### Content: 
 1. Update that RICOH Theta V cannot interface with OpenCV directly via LiveFeed 
 2. Discussed update of frame detection algorithm to focus on canny edge detection instead of colour masking - results were better 
 
 ### To Do: 
 1. Find workaround for image processing stage
+    - Explore porting entire system to Linux 
+    - Access RICOH THETA V images using gphoto2 package via command in bash 
+    - Image processing to be done on single images instead of live video feed 
+2. Script out the accessing of images from RICOH THETA V camera in bash 
+3. Download and install MATLAB and relevant drivers into Linux 
+
+*** 
+## Meeting 8 (13 Feb 18) 
+### Content: 
+1. Update that there were minor problems with accessing RICOH THETA V via gphoto2
+2. Re-installed Linux 
+3. Discussion on way forward: 
+    - Prioritise the mapping of pixel locations to actual azimuths 
+    - If possible, link up the image processing to current methods for sampling and interpolation 
+
+### To Do: 
+1. Figure out RICOH THETA V api commands via gphoto2 to script out the accessing of camera images 
+2. Improve on frame detection algorithm: Currently not robust enough to detect frame in the stitched image of the RICOH THETA V Camera 
+3. Map pixel locations to actual azimuths 
